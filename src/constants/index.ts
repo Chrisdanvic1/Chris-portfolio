@@ -7,13 +7,14 @@ export const DEVELOPER_INFO = {
     "I am a junior software engineer passionate about building scalable, high-performance web applications. I specialize in the JavaScript ecosystem across the entire stack, from frontend design to backend APIs and databases. Ready for internships and junior software engineering roles.",
   longBio:
     "I build responsive user interfaces, robust RESTful APIs, and efficient database architectures. Through my internship and academic projects, I've developed a strong foundation in modern software engineering principles, clean code, and collaborative team workflows. I thrive on solving complex technical challenges and translating them into user-friendly digital products.",
-  email: "your.email@example.com",
-  phone: "+1 (555) 123-4567",
-  location: "San Francisco, CA (Open to Remote)",
-  resumeUrl: "#", // Placeholder for resume PDF download link
+  email: "chrisdanvic13@gmail.com",
+  phone: "+ (234) 913-732-8807",
+  location: "Lagos, NG (Open to Remote)",
+  resumeUrl:
+    "https://drive.google.com/file/d/1UixOHZRSjxbZD8LQGxA90gVXdxX3JAAd/view?usp=sharing", // Placeholder for resume PDF download link
   socials: {
-    github: "https://github.com/yourusername",
-    linkedin: "https://linkedin.com/in/yourusername",
+    github: "https://github.com/Chrisdanvic1",
+    linkedin: "https://www.linkedin.com/in/obimma-victor/",
   },
 };
 
@@ -78,8 +79,8 @@ export const PROJECTS: Project[] = [
       "Express.js",
       "MongoDB",
     ],
-    liveLink: "#", // Placeholder for live demo
-    githubLink: "#", // Placeholder for GitHub repo
+    liveLink: "https://todo-api-full.vercel.app/", // Placeholder for live demo
+    githubLink: "https://github.com/Chrisdanvic1/Todo-API-Full", // Placeholder for GitHub repo
     imageAlt: "TaskFlow Manager App Interface Screenshot Placeholder",
   },
   {
@@ -102,8 +103,9 @@ export const PROJECTS: Project[] = [
       " Firestore",
       "Cloudinary",
     ],
-    liveLink: "#",
-    githubLink: "#",
+    liveLink: "https://blogapp4.netlify.app/",
+    githubLink:
+      "https://github.com/Chrisdanvic1/Bincom-Assignments/tree/main/blogApp/www",
     imageAlt: "Synthetix AI Assistant Chat UI Screenshot Placeholder",
   },
   {
@@ -119,8 +121,8 @@ export const PROJECTS: Project[] = [
       "Firestore database",
     ],
     tech: ["JavaScript", " Firebase", "Authentication", " Firestore"],
-    liveLink: "#",
-    githubLink: "#",
+    liveLink: "https://auth-app9.netlify.app/",
+    githubLink: "https://github.com/Chrisdanvic1/firebase-login",
     imageAlt: "LedgerPulse SaaS Dashboard Screenshot Placeholder",
   },
 ];
@@ -145,8 +147,6 @@ export const EXPERIENCE: ExperienceItem[] = [
       "Node.js",
       "Express.js",
       "MongoDB",
-      "Jest",
-      "Stripe",
     ],
   },
 ];

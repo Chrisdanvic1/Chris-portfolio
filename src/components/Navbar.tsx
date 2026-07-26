@@ -1,10 +1,9 @@
 import { useState, useEffect } from "react";
-import { Menu, X, Sun, Moon } from "lucide-react";
-import { useTheme } from "../hooks/useTheme";
+import { Menu, X } from "lucide-react";
+
 import { DEVELOPER_INFO } from "../constants";
 
 export default function Navbar() {
-  const { theme, toggleTheme } = useTheme();
   const [isOpen, setIsOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("hero");
 
@@ -14,7 +13,6 @@ export default function Navbar() {
     { id: "tech-stack", label: "Skills" },
     { id: "projects", label: "Projects" },
     { id: "experience", label: "Experience" },
-    { id: "github", label: "GitHub" },
     { id: "contact", label: "Contact" },
   ];
 
@@ -77,7 +75,7 @@ export default function Navbar() {
               </button>
             ))}
 
-            <button
+            {/* <button
               onClick={toggleTheme}
               className="p-2 rounded-lg text-slate-500 dark:text-neutral-400 hover:bg-slate-100 dark:hover:bg-neutral-900 transition-colors cursor-pointer"
               aria-label="Toggle theme"
@@ -87,7 +85,7 @@ export default function Navbar() {
               ) : (
                 <Moon className="w-4 h-4" />
               )}
-            </button>
+            </button> */}
           </div>
 
           <div className="flex md:hidden items-center space-x-2">

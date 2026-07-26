@@ -4,8 +4,8 @@ import { PROJECTS } from "../constants";
 
 // Import local copied images
 import taskFlowImg from "../assets/task-flow.jpg";
-import aiChatImg from "../assets/ai-chat.jpg";
-import ledgerPulseImg from "../assets/ledger-pulse.jpg";
+import aiChatImg from "../assets/blogapp4.netlify.app_dashboard.png";
+import ledgerPulseImg from "../assets/auth-app9.netlify.app_.png";
 
 const projectImages: Record<string, string> = {
   "todo-api": taskFlowImg,
