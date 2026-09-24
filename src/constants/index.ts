@@ -4,7 +4,7 @@ export const DEVELOPER_INFO = {
   name: "Obimma Victor Odinakachukwu",
   role: "Full-Stack JavaScript Developer",
   shortBio:
-    "I am a junior software engineer passionate about building scalable, high-performance web applications. I specialize in the JavaScript ecosystem across the entire stack, from frontend design to backend APIs and databases. Ready for internships and junior software engineering roles.",
+    "I am a software engineer passionate about building scalable, high-performance web applications. I specialize in the JavaScript ecosystem across the entire stack, from frontend design to backend APIs and databases.",
   longBio:
     "I build responsive user interfaces, robust RESTful APIs, and efficient database architectures. Through my internship and academic projects, I've developed a strong foundation in modern software engineering principles, clean code, and collaborative team workflows. I thrive on solving complex technical challenges and translating them into user-friendly digital products.",
   email: "chrisdanvic13@gmail.com",

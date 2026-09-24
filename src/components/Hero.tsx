@@ -1,10 +1,10 @@
-import { motion } from 'framer-motion';
-import { Github, Linkedin, Mail, ArrowRight, Download } from 'lucide-react';
-import { DEVELOPER_INFO } from '../constants';
+import { motion } from "framer-motion";
+import { Github, Linkedin, Mail, ArrowRight, Download } from "lucide-react";
+import { DEVELOPER_INFO } from "../constants";
 
 export default function Hero() {
   const scrollToProjects = () => {
-    document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' });
+    document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
   };
 
   const containerVariants = {
@@ -23,7 +23,7 @@ export default function Hero() {
     visible: {
       opacity: 1,
       y: 0,
-      transition: { type: 'spring' as const, stiffness: 100, damping: 15 },
+      transition: { type: "spring" as const, stiffness: 100, damping: 15 },
     },
   };
 
@@ -38,21 +38,21 @@ export default function Hero() {
         animate="visible"
         className="max-w-4xl mx-auto px-4 text-center z-10"
       >
-        {/* Availability Badge */}
+        {/* Availability Badge 
         <motion.div variants={itemVariants} className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-200 dark:border-emerald-950 bg-emerald-50 dark:bg-emerald-950/30 text-xs font-semibold text-emerald-800 dark:text-emerald-400 mb-6">
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
           </span>
           Available for Junior Roles & Internships
-        </motion.div>
+        </motion.div>*/}
 
         {/* Heading */}
         <motion.h1
           variants={itemVariants}
           className="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-slate-900 dark:text-white leading-[1.1] mb-6"
         >
-          Hi, I'm{' '}
+          Hi, I'm{" "}
           <span className="text-emerald-600 dark:text-emerald-400">
             {DEVELOPER_INFO.name}
           </span>
@@ -86,7 +86,7 @@ export default function Hero() {
             View Projects
             <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
           </button>
-          
+
           <a
             href={DEVELOPER_INFO.resumeUrl}
             className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg text-sm font-semibold border border-slate-200 dark:border-neutral-800 bg-white dark:bg-black text-slate-700 dark:text-neutral-300 hover:bg-slate-50 dark:hover:bg-neutral-900 hover:border-slate-300 dark:hover:border-neutral-700 transition-colors w-full sm:w-auto"
